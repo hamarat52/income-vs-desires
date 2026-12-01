@@ -110,7 +110,7 @@ GİZLİLİK
 
 Sunucumuz yok. Hesap yok. Analitik yok. Maaşın ve giderlerin Safari'nin uzantı deposunda durur, bize gelmez. Gezdiğin siteler, gördüğün fiyatlar hiçbir yere gitmez. Dışarıya çıkan tek istek, döviz kuru tablosunu çeken günlük çağrıdır (ana kaynağa ulaşılamazsa aynı tablo iki yedek kaynaktan istenir); bu istekte seni tanımlayan hiçbir bilgi yoktur.
 
-E-posta, doküman ve bankacılık sitelerinde uzantı hiç çalışmaz. İstediğin siteyi de panelden tek dokunuşla kapatabilirsin.
+Gmail, Google Dokümanlar, Drive ve Takvim, Slack, Notion, Figma, GitHub ile Türkiye'deki mevduat ve katılım bankalarının sitelerinde (internet şubeleri dahil) uzantı hiç çalışmaz. İstediğin siteyi de panelden tek dokunuşla kapatabilirsin.
 
 
 REKLAM YOK

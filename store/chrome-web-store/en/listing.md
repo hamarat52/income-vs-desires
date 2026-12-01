@@ -104,8 +104,10 @@ visit and the prices you see go nowhere. The only outgoing request is a daily
 call that fetches the exchange-rate table (if the main source is unreachable,
 the same table is requested from two backup sources).
 
-The extension never runs on email, document or banking sites. You can also
-turn it off for any site with one click from the panel.
+The extension never runs on Gmail, Google Docs, Drive and Calendar, Slack,
+Notion, Figma, GitHub, or the websites of deposit and participation banks in
+Türkiye (online banking included). You can also turn it off for any site with
+one click from the panel.
 
 
 FREE

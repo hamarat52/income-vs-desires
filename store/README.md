@@ -137,7 +137,7 @@ bundan fazlasını iddia etmiyor. Apple metinlerinde ölçüm tablosu yok (başk
 tarayıcıda ölçüldü). Örnek rakamlar eklentinin `IVD.formatDuration`'ıyla
 hesaplandı (EN: 5.000 USD · 8 sa · 22 gün → $28.41/saat; $50 → 1.8 hours).
 
-### Karakter sınırları (komutla: `node scripts/check-listing-length.js --md`, 28.10.2026)
+### Karakter sınırları (komutla: `node scripts/check-listing-length.js --md`, 01.12.2026)
 
 Karakter = Unicode kod noktası; bayt = UTF-8. Betik ayrıca denetliyor: CWS
 ad/özet = `_locales` (tr, en) birebir; manifest metinlerinde `$` yok; Apple
@@ -153,20 +153,20 @@ of string type, and 112 or fewer characters long").
 |---|---|---|---|---|---|---|
 | CWS | tr | ad (manifest) | 75 kr | 15 | 15 | OK |
 | CWS | tr | özet (manifest) | 112 kr | 111 | 123 | OK |
-| CWS | tr | detaylı açıklama | 16000 kr | 2774 | 3026 | OK |
+| CWS | tr | detaylı açıklama | 16000 kr | 2890 | 3146 | OK |
 | CWS | en | ad (manifest) | 75 kr | 15 | 15 | OK |
 | CWS | en | özet (manifest) | 112 kr | 112 | 112 | OK |
-| CWS | en | detaylı açıklama | 16000 kr | 2605 | 2605 | OK |
+| CWS | en | detaylı açıklama | 16000 kr | 2730 | 2731 | OK |
 | App Store | tr | ad | 30 kr | 27 | 29 | OK |
 | App Store | tr | alt başlık | 30 kr | 28 | 33 | OK |
 | App Store | tr | tanıtım metni | 170 kr | 128 | 143 | OK |
 | App Store | tr | anahtar kelimeler | 100 bayt | 88 | 96 | OK |
-| App Store | tr | açıklama | 4000 kr | 2302 | 2543 | OK |
+| App Store | tr | açıklama | 4000 kr | 2418 | 2663 | OK |
 | App Store | en | ad | 30 kr | 27 | 27 | OK |
 | App Store | en | alt başlık | 30 kr | 30 | 30 | OK |
 | App Store | en | tanıtım metni | 170 kr | 133 | 133 | OK |
 | App Store | en | anahtar kelimeler | 100 bayt | 97 | 97 | OK |
-| App Store | en | açıklama | 4000 kr | 2388 | 2388 | OK |
+| App Store | en | açıklama | 4000 kr | 2513 | 2514 | OK |
 | App Store | en | review notu | 4000 bayt | 1071 | 1071 | OK |
 | App Store | tr | review notu | 4000 bayt | 1099 | 1178 | OK |
 

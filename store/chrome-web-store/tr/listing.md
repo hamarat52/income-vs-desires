@@ -123,8 +123,10 @@ siteler, gördüğün fiyatlar hiçbir yere gitmez. Dışarıya çıkan tek iste
 döviz kuru tablosunu çeken günlük çağrıdır (ana kaynağa ulaşılamazsa aynı
 tablo iki yedek kaynaktan istenir).
 
-E-posta, doküman ve bankacılık sitelerinde eklenti hiç çalışmaz. İstediğin
-siteyi de panelden tek tıkla kapatabilirsin.
+Gmail, Google Dokümanlar, Drive ve Takvim, Slack, Notion, Figma, GitHub ile
+Türkiye'deki mevduat ve katılım bankalarının sitelerinde (internet şubeleri
+dahil) eklenti hiç çalışmaz. İstediğin siteyi de panelden tek tıkla
+kapatabilirsin.
 
 
 ÜCRETSİZ

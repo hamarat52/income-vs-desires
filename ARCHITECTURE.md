@@ -12,7 +12,9 @@ gerek"e cevirir. Cati yok, derleme adimi yok, TypeScript yok — duz JavaScript.
     yedekler `https://open.er-api.com/*` ve `https://cdn.jsdelivr.net/*`
     (fawazahmed0 currency-api). Hepsi anahtarsiz, `ACAO: *` (curl, 2026-10-24).
   - `content_scripts`: `<all_urls>`, `document_idle`; mail/docs/drive/calendar,
-    Slack, Notion, Figma, GitHub ve 4 banka `exclude_matches` ile disarida.
+    Slack, Notion, Figma, GitHub ve Turkiye'deki mevduat + katilim bankalari
+    (BDDK/TKBB listesi 2026-12-01, internet subeleri dahil) `exclude_matches`
+    ile disarida. Liste `test/test-exclude.js` ile denetlenir.
 - `src/background.js` — service worker; `chrome.alarms` (24 saat) + `fetch`, `storage.local`
   onbellegi. `SOURCES` sirayla denenir (frankfurter -> er-api -> currency-api, her biri
   8 sn zaman asimi); hepsi duserse bayat onbellek `stale: true` ile, o da yoksa

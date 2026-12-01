@@ -30,8 +30,9 @@ hedefleri aynı `manifest.json` + `src/` ile hazırlanıyor; henüz yayında de�
 - Aydınlık (varsayılan) ve karanlık görünüm.
 - Dinamik sayfalar: geç yüklenen ve yerinde güncellenen fiyatlar
   (MutationObserver) ve adres değiştiren tek sayfa uygulamaları izlenir.
-- Gmail, Google Docs/Drive/Calendar, Slack, Notion, Figma, GitHub ve 4
-  bankanın sitelerinde eklenti hiç çalışmaz.
+- Gmail, Google Docs/Drive/Calendar, Slack, Notion, Figma, GitHub ve
+  Türkiye'deki mevduat ve katılım bankalarının sitelerinde (internet şubeleri
+  dahil) eklenti hiç çalışmaz.
 - Saha testi (28.10.2026): 10 Türk alışveriş sitesi ve Google Alışveriş'te
   gerçek sayfada doğrulandı; ayrıntı `docs/qa/saha-testi-2026-10-28.json`.
 
@@ -62,6 +63,16 @@ hedefleri aynı `manifest.json` + `src/` ile hazırlanıyor; henüz yayında de�
   düğmesine basılınca Giderler sayfası eski değerle açılabiliyordu. Bekleyen
   kayıt artık sayfa açılmadan önce yazılıyor (yazma takılırsa en çok 1 sn
   beklenir, hata sayfanın açılmasını engellemez). Test: `test/test-popup.js`.
+- Banka dışlama listesi: `exclude_matches` içindeki `*.bankasi.com.tr` deseni
+  gerçek bir alan adına karşılık gelmiyordu; etkin olarak yalnız Garanti BBVA,
+  İş Bankası ve Akbank dışarıdaydı, Ziraat, Halkbank, VakıfBank, Yapı Kredi
+  gibi bankaların sitelerinde içerik betiği çalışıyordu. Ölü desen kaldırıldı;
+  liste BDDK'nın mevduat ve katılım bankaları listesi (TMSF bünyesindekiler
+  dahil) ve TKBB üye listesinden (2026-12-01) 47 bankaya, 62 desene
+  genişletildi. Her alan adı `dig` ile çözüldü. Mağaza metinleri artık genel
+  bir "e-posta ve bankacılık" iddiası taşımıyor, dışlananları tek tek sayıyor.
+  Test: `test/test-exclude.js`; gerçek Chrome'da 9 bankanın ana sayfası ve
+  internet şubesi adresinde içerik betiğinin yüklenmediği doğrulandı.
 
 ### Bilinen sınırlar
 

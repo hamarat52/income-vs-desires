@@ -205,6 +205,7 @@ izin gerekçeleri, form cevapları, ham ekran görüntüleri). Kontrol listesi:
 | `test/test-money.js` | Birim testleri: fiyat yakalama, sayı ayrıştırma, süre birimleri (`node test/test-money.js`) |
 | `test/test-background.js` | Service worker testleri: kur çekme, önbellek, çöküş yolları (`node test/test-background.js`) |
 | `test/test-popup.js` | Panel testi: bekleyen kayıt Giderler açılmadan yazılıyor mu (`node test/test-popup.js`) |
+| `test/test-exclude.js` | Dışlama listesi: banka ana sayfası ve internet şubesi adresleri dışlanıyor, alışveriş siteleri dışlanmıyor, izinler değişmedi (`node test/test-exclude.js`) |
 | `test/build-popup-preview.js` | Ayar panelini tarayıcıda açılabilir tek dosyaya gömer; ayrıca `popup-stage.html` (büyütülmüş vitrin) üretir |
 | `test/build-options-preview.js` | Giderler sayfası için aynısı; `window.__ivdErrors`'a yakalanan hataları da toplar |
 | `scripts/build-cws-zip.sh` | Chrome Web Store paketi: yalnız `manifest.json` + `src/` → `dist/income-vs-desires-chrome-<sürüm>.zip` |
@@ -269,8 +270,12 @@ setine bölünmüştü; bu ölçüm onların yerini alır.
   kendi düğümlerini hiç silmez. React gibi çatıların fiyatı yerinde
   güncellemesi izleniyor (yukarıya bak), ama bu davranış saha testindeki
   siteler dışında gerçek tarayıcıda doğrulanmadı.
-- Gmail, Docs, Drive, Calendar, Slack, Notion, Figma, GitHub ve 4 banka
-  `exclude_matches` ile hariç tutuldu. Google Alışveriş dahil diğer Google
+- Gmail, Docs, Drive, Calendar, Slack, Notion, Figma, GitHub ve Türkiye'deki
+  mevduat ve katılım bankalarının siteleri (internet şubeleri dahil)
+  `exclude_matches` ile hariç tutuldu. Banka listesi BDDK ve TKBB üye
+  listelerinden (2026-12-01) çıkarıldı, her alan adı `dig` ile doğrulandı;
+  kalkınma ve yatırım bankaları ile kredi kartı marka siteleri listede yok.
+  Denetim: `node test/test-exclude.js`. Google Alışveriş dahil diğer Google
   sayfalarında eklenti çalışır.
 - Trendyol'da ilk yüklemede görünmeyen (0×0) fiyat kopyaları da çevriliyor;
   tam yeniden taramada bunlar atlanıyor (28.10 ölçümünde 188 → 143). Ekranda
