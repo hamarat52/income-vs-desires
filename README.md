@@ -1,7 +1,21 @@
-# IncomeVsDesires
+# Income vs Desires (IncomeVsDesires)
 
 İnternette gezerken gördüğün fiyatları, **senin maaşına göre ne kadar çalışman
-gerektiğine** çeviren Chrome eklentisi.
+gerektiğine** çeviren ücretsiz Chrome eklentisi.
+
+**[Chrome Web Mağazası'ndan ekle](https://chromewebstore.google.com/detail/incomevsdesires/aepcofkmmhpdcdcgbhcacpjngoppdblf)** ·
+[Web sitesi](https://hamaratlabs.com/income-vs-desires/) ·
+[Saatlik ücret hesaplama](https://hamaratlabs.com/income-vs-desires/saatlik-ucret-hesaplama) ·
+[Tanıtım videosu](https://www.youtube.com/shorts/k1xtw04tWjA) ·
+[Değişiklikler](CHANGELOG.md)
+
+[![Chrome Web Store sürümü](https://img.shields.io/chrome-web-store/v/aepcofkmmhpdcdcgbhcacpjngoppdblf?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/incomevsdesires/aepcofkmmhpdcdcgbhcacpjngoppdblf)
+
+**English:** Income vs Desires is a free Chrome extension that turns prices on
+shopping sites into hours of work, based on your take-home pay. No account, no
+analytics, Turkish and English.
+[Add to Chrome](https://chromewebstore.google.com/detail/incomevsdesires/aepcofkmmhpdcdcgbhcacpjngoppdblf) ·
+[Website](https://hamaratlabs.com/income-vs-desires/)
 
 > Spor ayakkabı: ~~500 TL~~ → **1,8 saat**
 
