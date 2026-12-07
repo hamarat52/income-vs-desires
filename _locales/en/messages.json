@@ -8,8 +8,12 @@
     "description": "Sayı/para biçimi için BCP 47 etiketi. Çevirmeyin."
   },
   "extName": {
+    "message": "Income vs Desires: Prices in Work Hours",
+    "description": "Eklenti adı: Chrome Web Store, kurulum penceresi ve chrome://extensions buradan okur (en fazla 75 karakter). Panel başlığı appName kullanır."
+  },
+  "appName": {
     "message": "IncomeVsDesires",
-    "description": "Eklenti adı (mağaza adı da buradan gelir)."
+    "description": "Panelin (popup) başlığı ve sekme adı; mağaza adından bağımsız kısa marka."
   },
   "extDescription": {
     "message": "Enter your pay, see prices as hours of work. 50 dollars becomes 1.8 hours. No data collection, no sign-up, free.",

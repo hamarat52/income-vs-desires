@@ -8,8 +8,12 @@
     "description": "Sayı/para biçimi için BCP 47 etiketi. Çevirmeyin."
   },
   "extName": {
+    "message": "Income vs Desires: Fiyatı Çalışma Saatine Çevir",
+    "description": "Eklenti adı: Chrome Web Store, kurulum penceresi ve chrome://extensions buradan okur (en fazla 75 karakter). Panel başlığı appName kullanır."
+  },
+  "appName": {
     "message": "IncomeVsDesires",
-    "description": "Eklenti adı (mağaza adı da buradan gelir)."
+    "description": "Panelin (popup) başlığı ve sekme adı; mağaza adından bağımsız kısa marka."
   },
   "extDescription": {
     "message": "Maaşını gir, fiyatlar çalışma saatine dönüşsün. 500 TL yerine 1,8 saat. Veri toplamaz, kayıt istemez, ücretsiz.",

@@ -3,6 +3,17 @@
 Biçim [Keep a Changelog](https://keepachangelog.com/tr-TR/1.1.0/) esaslı;
 sürümler [SemVer](https://semver.org/lang/tr/) izler.
 
+## [0.1.1] - 2026-12-07
+
+### Değişenler
+
+- Mağaza adı (manifest `name`, `_locales` `extName`): TR "Income vs Desires:
+  Fiyatı Çalışma Saatine Çevir", EN "Income vs Desires: Prices in Work Hours"
+  (önceden iki dilde "IncomeVsDesires"). Panel başlığı yeni `appName`
+  anahtarıyla kısa marka olarak kalır.
+- Mağaza metinleri (`store/chrome-web-store/{tr,en}/listing.md`) yayındaki
+  açıklamayla eşitlendi; açıklama ürünün ne yaptığını söyleyen cümleyle başlıyor.
+
 ## [0.1.0] - 2026-10-28
 
 İlk yayın. Hedef: Chrome Web Mağazası (Manifest V3). Safari (macOS ve iOS)

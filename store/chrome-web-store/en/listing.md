@@ -18,11 +18,12 @@ Lengths and manifest equality: `node scripts/check-listing-length.js`.
 ## Name (from manifest, ≤ 75)
 
 ```
-IncomeVsDesires
+Income vs Desires: Prices in Work Hours
 ```
 
-Same name in both languages (name decision is Yusuf's; not changed). A
-descriptive EN name for later, **awaiting Yusuf**: `IncomeVsDesires: Prices in Hours of Your Work` (46).
+`_locales/en/messages.json > extName`, 39 characters. Yusuf's decision
+2026-12-07 (0.1.1): spaced brand + what it does. The popup header keeps the
+short brand via `appName` (`IncomeVsDesires`).
 
 ## Summary (from manifest, ≤ 112)
 
@@ -36,79 +37,45 @@ Example verified with the extension's own `IVD.formatDuration`
 ## Detailed description
 
 ```
-Price tags speak in money. You live your life in hours.
+Income vs Desires is a free Chrome extension that converts prices on shopping sites into hours of work, based on your monthly take-home pay.
 
-IncomeVsDesires turns prices on the web into your working time. For someone
-who takes home $5,000 a month working 8 hours a day, a $79.99 pair of
-sneakers reads "2.8 hours". Click it and the price comes back.
-
+Price tags speak in money. You live your life in hours. For someone who takes home $5,000 a month working 8 hours a day, a $79.99 pair of sneakers reads "2.8 hours". Click it and the price comes back.
 
 HOW IT WORKS
 
-1. Enter your monthly take-home pay, how many hours a day and how many days a
-   month you work.
+1. Enter your monthly take-home pay, how many hours a day and how many days a month you work.
 2. Go shopping. Prices now read in hours, days and months.
 3. Watch your mind change.
 
-Your hourly rate is: take-home pay / (hours per day x days per month).
-With $5,000 a month, 8 hours a day and 22 days a month, one hour of your work
-is worth $28.41.
-
+Your hourly rate is: take-home pay / (hours per day x days per month). With $5,000 a month, 8 hours a day and 22 days a month, one hour of your work is worth $28.41.
 
 UNITS COME FROM YOUR SCHEDULE
 
-"1 day" is one of your workdays and "1 month" is one full paycheck. Not
-calendar time, but time spent working, so the number stays concrete. Prefer
-calendar time? Turn on "1 day = 24 hours".
-
+"1 day" is one of your workdays and "1 month" is one full paycheck. Not calendar time, but time spent working, so the number stays concrete. Prefer calendar time? Turn on "1 day = 24 hours".
 
 YOUR FIXED EXPENSES
 
-Add rent, phone plan and subscriptions; a donut chart shows how many days of
-your month go to each. Yearly payments are split into months automatically.
-Instead of knowing that rent is 30% of your pay, you see that you work 6.6
-days a month for it.
-
+Add rent, phone plan and subscriptions; a donut chart shows how many days of your month go to each. Yearly payments are split into months automatically. Instead of knowing that rent is 30% of your pay, you see that you work 6.6 days a month for it.
 
 FOREIGN-CURRENCY PRICES
 
-Turkish lira, US dollar, euro and British pound are supported. A price written
-in one of them is first converted to your currency. Rates come daily from
-European Central Bank data.
-
+Turkish lira, US dollar, euro and British pound are supported. A price written in one of them is first converted to your currency. Rates come daily from European Central Bank data.
 
 TESTED ON REAL PAGES (October 28, 2026)
 
-We measured how many prices it converted and how long the scan took on
-10 Turkish shopping sites and Google Shopping (Turkey), including LC Waikiki
-(145 prices, 34 ms), Trendyol (143 prices, 33 ms), Hepsiburada (90 prices,
-50 ms) and Amazon.com.tr (79 prices, 124 ms). The same day it was also tried
-with US dollar prices on two US stores: IKEA US (40 prices) and Zappos
-(283 prices).
+Tried on 10 large Turkish shopping sites and one price comparison page. It converted up to 145 prices on a single page, and the scan took 50 ms or less on 10 of these 11 pages. It also worked with US dollar prices on two US stores.
 
-The extension keeps no list of sites; it recognises how prices are written on
-the page, so it also works on sites that aren't listed.
-
+The extension keeps no list of sites; it recognises how prices are written on the page, so it also works on sites we didn't test.
 
 LANGUAGES
 
 English and Turkish; it follows your browser's language.
 
-
 PRIVACY
 
-No server. No account. No analytics. Your pay and expenses stay in Chrome's
-own settings storage; if Chrome sync is on, Chrome carries them to your other
-devices through your own Google account, and nothing reaches us. The sites you
-visit and the prices you see go nowhere. The only outgoing request is a daily
-call that fetches the exchange-rate table (if the main source is unreachable,
-the same table is requested from two backup sources).
+No server. No account. No analytics. Your pay and expenses stay in Chrome's own settings storage; if Chrome sync is on, Chrome carries them to your other devices through your own Google account, and nothing reaches us. The sites you visit and the prices you see go nowhere. The only outgoing request is a daily call that fetches the exchange-rate table (if the main source is unreachable, the same table is requested from two backup sources).
 
-The extension never runs on Gmail, Google Docs, Drive and Calendar, Slack,
-Notion, Figma, GitHub, or the websites of deposit and participation banks in
-Türkiye (online banking included). You can also turn it off for any site with
-one click from the panel.
-
+The extension never runs on Google's email, document, file and calendar services, on some team and developer tools, or on the websites of deposit and participation banks in Türkiye (online banking included). You can also turn it off for any site with one click from the panel.
 
 FREE
 

@@ -21,17 +21,14 @@ bulunamadı (31.07.2026 taraması).
 ## Ad (manifest'ten, ≤ 75)
 
 ```
-IncomeVsDesires
+Income vs Desires: Fiyatı Çalışma Saatine Çevir
 ```
 
-`_locales/tr/messages.json > extName` (betik eşitliği denetler). Uzun ad
-önerisi **Yusuf onayı bekliyor** (değiştirilmedi):
-
-| Seçenek | Karakter | Not |
-|---|---|---|
-| `IncomeVsDesires: Fiyatları Maaşına Göre Saate Çevirir` | 53 | önerilen; üç arama kelimesi (fiyat, maaş, saat) |
-| `IncomeVsDesires: Fiyat Saat Çevirici, Saatlik Ücret Hesaplama` | 61 | robotik okunuyor |
-| `IncomeVsDesires` | 15 | şu an manifest'te; aranmayan tek kelime |
+`_locales/tr/messages.json > extName` (betik eşitliği denetler). 47 karakter.
+Yusuf kararı 2026-12-07 (0.1.1): boşluklu marka + işlev. Önceki ad
+`IncomeVsDesires` mağaza aramasında boşluklu yazınca bulunmuyordu (seo ölçümü,
+OBS `Derin Araştırmalar/SEO/2026-12-07 Chrome Web Store ASO Taslağı.md`).
+Panel başlığı kısa marka olarak `appName` (`IncomeVsDesires`) kullanır.
 
 ## Kısa açıklama (manifest'ten, ≤ 112)
 
@@ -46,12 +43,9 @@ Maaşını gir, fiyatlar çalışma saatine dönüşsün. 500 TL yerine 1,8 saat
 ## Detaylı açıklama
 
 ```
-Fiyat etiketleri parayla konuşur, sen ise hayatını saatle yaşıyorsun.
+Income vs Desires, alışveriş sitelerindeki fiyatları aylık net maaşına göre çalışma saatine çeviren ücretsiz bir Chrome eklentisidir.
 
-IncomeVsDesires internetteki fiyatları senin mesaine çevirir. 2.499 TL'lik bir
-ayakkabı, günde 8 saat çalışan biri için "1,1 gün" diye yazar. Rakama
-tıklarsan fiyat geri gelir.
-
+Fiyat etiketleri parayla konuşur, sen ise hayatını saatle yaşıyorsun. 2.499 TL'lik bir ayakkabı, günde 8 saat çalışan biri için "1,1 gün" diye yazar. Rakama tıklarsan fiyat geri gelir.
 
 NASIL ÇALIŞIR
 
@@ -62,72 +56,33 @@ NASIL ÇALIŞIR
 Saatlik ücretin şöyle hesaplanır: net maaş / (günlük saat x aylık gün).
 50.000 TL maaşla günde 8 saat, ayda 22 gün çalışan biri için saati 284,09 TL.
 
-
 BİRİMLER SENİN DÜZENİNDEN GELİR
 
-"1 gün" senin bir günlük mesain, "1 ay" ise tam bir maaşın. Takvim günü değil,
-çalışarak geçirdiğin süre. Böylece rakam soyut kalmıyor. Takvim süresini
-tercih edersen "1 gün = 24 saat" seçeneğini aç.
-
+"1 gün" senin bir günlük mesain, "1 ay" ise tam bir maaşın. Takvim günü değil, çalışarak geçirdiğin süre. Böylece rakam soyut kalmıyor. Takvim süresini tercih edersen "1 gün = 24 saat" seçeneğini aç.
 
 SABİT GİDERLERİN
 
-Kira, aidat ve dijital abonelikleri girersin; ayın kaç gününü hangisine
-çalıştığını halka grafikte gösterir. Yıllık ödemeler otomatik aylığa bölünür.
-Kiranın maaşının yüzde kaçı olduğunu bilmek yerine, ayın kaç gününü ona
-çalıştığını görürsün.
-
+Kira, aidat ve dijital abonelikleri girersin; ayın kaç gününü hangisine çalıştığını halka grafikte gösterir. Yıllık ödemeler otomatik aylığa bölünür. Kiranın maaşının yüzde kaçı olduğunu bilmek yerine, ayın kaç gününü ona çalıştığını görürsün.
 
 DÖVİZLİ FİYATLAR
 
-Türk lirası, dolar, euro ve sterlin desteklenir. Bunlardan biriyle yazılmış
-bir fiyat önce senin para birimine çevrilir. Kurlar Avrupa Merkez Bankası
-verisinden günlük alınır.
-
+Türk lirası, dolar, euro ve sterlin desteklenir. Bunlardan biriyle yazılmış bir fiyat önce senin para birimine çevrilir. Kurlar Avrupa Merkez Bankası verisinden günlük alınır.
 
 GERÇEK SAYFALARDA TEST EDİLDİ (28 Ekim 2026)
 
-Sayfadaki fiyatların kaçını çevirdiği ve taramanın kaç milisaniye sürdüğü
-ölçüldü:
+Türkiye'deki 10 büyük alışveriş sitesinde ve bir fiyat karşılaştırma sayfasında denendi. Tek bir sayfada 145'e kadar fiyatı çevirdi; tarama bu 11 sayfanın 10'unda 50 milisaniye ya da daha kısa sürdü. ABD'deki iki mağazada dolar fiyatlarla da çalıştı.
 
-  LC Waikiki         145 fiyat      34 ms
-  Trendyol           143 fiyat      33 ms
-  n11                 93 fiyat      25 ms
-  Hepsiburada         90 fiyat      50 ms
-  Amazon.com.tr       79 fiyat     124 ms
-  Google Alışveriş    62 fiyat      41 ms
-  Migros              51 fiyat      31 ms
-  Teknosa             49 fiyat      35 ms
-  Çiçeksepeti         45 fiyat      12 ms
-  Sahibinden          20 fiyat      38 ms
-  MediaMarkt           8 fiyat      29 ms   (ilk ekran; ürünler kaydırınca yüklenir)
-
-Aynı gün ABD'deki iki mağazada dolar fiyatlarla da denendi: IKEA US
-(40 fiyat) ve Zappos (283 fiyat).
-
-Eklenti site listesi tutmaz, sayfadaki fiyat yazımını tanır. Bu yüzden listede
-olmayan sitelerde de çalışır.
-
+Eklenti site listesi tutmaz, sayfadaki fiyat yazımını tanır. Bu yüzden test edilmeyen sitelerde de çalışır.
 
 DİL
 
 Türkçe ve İngilizce; tarayıcının diline göre açılır.
 
-
 GİZLİLİK
 
-Sunucumuz yok. Hesap yok. Analitik yok. Maaşın ve giderlerin Chrome'un kendi
-ayar deposunda durur; Chrome senkronizasyonun açıksa Chrome bunları kendi
-Google hesabındaki diğer cihazlarına taşır, bize hiçbir şey gelmez. Gezdiğin
-siteler, gördüğün fiyatlar hiçbir yere gitmez. Dışarıya çıkan tek istek,
-döviz kuru tablosunu çeken günlük çağrıdır (ana kaynağa ulaşılamazsa aynı
-tablo iki yedek kaynaktan istenir).
+Sunucumuz yok. Hesap yok. Analitik yok. Maaşın ve giderlerin Chrome'un kendi ayar deposunda durur; Chrome senkronizasyonun açıksa Chrome bunları kendi Google hesabındaki diğer cihazlarına taşır, bize hiçbir şey gelmez. Gezdiğin siteler, gördüğün fiyatlar hiçbir yere gitmez. Dışarıya çıkan tek istek, döviz kuru tablosunu çeken günlük çağrıdır (ana kaynağa ulaşılamazsa aynı tablo iki yedek kaynaktan istenir).
 
-Gmail, Google Dokümanlar, Drive ve Takvim, Slack, Notion, Figma, GitHub ile
-Türkiye'deki mevduat ve katılım bankalarının sitelerinde (internet şubeleri
-dahil) eklenti hiç çalışmaz. İstediğin siteyi de panelden tek tıkla
-kapatabilirsin.
-
+Google'ın e-posta, doküman, dosya ve takvim servislerinde, bazı ekip ve yazılım araçlarında ve Türkiye'deki mevduat ve katılım bankalarının sitelerinde (internet şubeleri dahil) eklenti hiç çalışmaz. İstediğin siteyi de panelden tek tıkla kapatabilirsin.
 
 ÜCRETSİZ
 
